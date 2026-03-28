@@ -1,0 +1,91 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+
+body{
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: linear-gradient(135deg, #2563EB, #0F172A);
+}
+
+.main-container{
+	display: flex;
+	border: 5px solid white;
+	border-radius: 8px;
+	background-color: #fff;
+}
+
+.login{
+	background-color: #0F172A;
+	color: #F8FAFC;
+	padding: 140px 100px;
+	border: 0px solid #0198AA;
+	border-radius: 8px 0px 0px 8px;
+}
+
+.credentials{
+	background-color: #F8FAFC;
+	padding-top: 0;
+	padding-bottom: 0;
+	padding-left: 25px;
+	padding-right: 30px;
+	margin-top: auto;
+	margin-bottom: auto;
+}
+
+input{
+	max-width: 200px;
+	height: 26px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	padding: 4px;
+}
+
+input:focus{
+	outline: none;
+	border-color: #2563EB;
+	box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
+
+.button-div{
+	display: flex;
+	gap: 10px;
+}
+
+.button-div button{
+	flex: 1;
+	height: 24px;
+	background-color: #2563EB;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: 0.3s ease;
+}
+
+.button-div button:hover{
+	background-color: #1D4ED8;
+	transform: scale(1.05);
+}
+
+.forgot-password:link, .forgot-password:visited{
+	color: #2563EB;
+	transition: 0.3s;
+}
+
+.forgot-password:hover{
+	color: #1D4ED8;
+}
+
+.sign-up{
+	color: #2563EB;
+	transition: 0.3s;
+}
+
+.sign-up:hover{
+	color: #1D4ED8;
+}
